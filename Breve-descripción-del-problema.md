@@ -3,3 +3,5 @@ Durante este proyecto se desarrollará una aplicación que se asemeje a un lengu
 En este pseudo lenguaje se contará con cierto tipo de datos, como es el caso de int, float, long, char, con cada tipo teniendo un cierto numero de bytes que se les asignara información. Estos datos se manejarán como copias, menos el caso de las struct.
 
 Las variables para C! se crearán en un servidor conectado por sockets a la interfaz. Este servidor recibirá instrucciones en formato json de parte de la interfaz y mediante estas asignara la cantidad de bytes correspondiente a cada una de las peticiones de la interfaz.
+
+Ambos, el servidor y la interfaz serán programados en C++
