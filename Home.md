@@ -1,0 +1,1 @@
+Este es el primer proyecto del curso Algoritmos y Estructuras de Datos 2, del primer semestre del 2021
