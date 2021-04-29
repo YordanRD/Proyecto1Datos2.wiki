@@ -1,1 +1,1 @@
-![](![image](https://user-images.githubusercontent.com/67967986/116497345-b619a380-a86c-11eb-8651-00dd3b64a507.png))
+![](https://github.com/YordanRD/Proyecto1Datos2/issues/4#issue-870566388)
